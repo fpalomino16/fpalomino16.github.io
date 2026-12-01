@@ -2144,7 +2144,8 @@ textarea.w-input, textarea.w-select {
   text-decoration: none;
 }
 
-.text-h3:hover {
+a.text-h3:hover,
+a .text-h3:hover {
   color: var(--_collection-1---blue);
 }
 
