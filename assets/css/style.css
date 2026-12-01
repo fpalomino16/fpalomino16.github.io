@@ -372,88 +372,6 @@ pre.w-code-block code > span {
   display: contents;
 }
 
-.w-webflow-badge, .w-webflow-badge > img {
-  box-sizing: unset;
-  width: unset;
-  height: unset;
-  max-height: unset;
-  max-width: unset;
-  min-height: unset;
-  min-width: unset;
-  margin: unset;
-  padding: unset;
-  float: unset;
-  clear: unset;
-  border: unset;
-  border-radius: unset;
-  background: unset;
-  background-image: unset;
-  background-position: unset;
-  background-size: unset;
-  background-repeat: unset;
-  background-origin: unset;
-  background-clip: unset;
-  background-attachment: unset;
-  background-color: unset;
-  box-shadow: unset;
-  transform: unset;
-  direction: unset;
-  font-family: unset;
-  font-weight: unset;
-  color: unset;
-  font-size: unset;
-  line-height: unset;
-  font-style: unset;
-  font-variant: unset;
-  text-align: unset;
-  letter-spacing: unset;
-  -webkit-text-decoration: unset;
-  text-decoration: unset;
-  text-indent: unset;
-  text-transform: unset;
-  list-style-type: unset;
-  text-shadow: unset;
-  vertical-align: unset;
-  cursor: unset;
-  white-space: unset;
-  word-break: unset;
-  word-spacing: unset;
-  word-wrap: unset;
-  transition: unset;
-}
-
-.w-webflow-badge {
-  white-space: nowrap;
-  cursor: pointer;
-  box-shadow: 0 0 0 1px #0000001a, 0 1px 3px #0000001a;
-  visibility: visible !important;
-  opacity: 1 !important;
-  z-index: 2147483647 !important;
-  color: #aaadb0 !important;
-  width: auto !important;
-  height: auto !important;
-  overflow: unset !important;
-  background-color: #fff !important;
-  border-radius: 3px !important;
-  margin: 0 !important;
-  padding: 6px !important;
-  font-size: 12px !important;
-  line-height: 14px !important;
-  text-decoration: none !important;
-  display: inline-block !important;
-  position: fixed !important;
-  inset: auto 12px 12px auto !important;
-  transform: none !important;
-}
-
-.w-webflow-badge > img {
-  position: unset;
-  visibility: unset !important;
-  opacity: 1 !important;
-  vertical-align: middle !important;
-  display: inline-block !important;
-}
-
 h1, h2, h3, h4, h5, h6 {
   margin-bottom: 10px;
   font-weight: bold;
@@ -2487,58 +2405,6 @@ textarea.w-input, textarea.w-select {
   color: var(--_collection-1---off-white);
 }
 
-.footer-form {
-  width: 315px;
-  max-width: 100%;
-  margin-bottom: 0;
-}
-
-.footer-form-block {
-  justify-content: center;
-  align-items: center;
-  margin-top: 24px;
-  display: flex;
-}
-
-.footer-form-field {
-  border: 1px solid #a6b1bf;
-  border-top-left-radius: 4px;
-  border-bottom-left-radius: 4px;
-  height: 48px;
-  margin-bottom: 0;
-  padding: 12px 16px;
-  font-size: 14px;
-  line-height: 22px;
-  transition: all .2s;
-}
-
-.footer-form-field:hover, .footer-form-field:focus {
-  border-color: #76879d;
-}
-
-.footer-form-field::placeholder {
-  color: #1a1b1fcc;
-  font-size: 14px;
-  line-height: 22px;
-}
-
-.footer-form-submit {
-  background-color: #1a1b1f;
-  background-image: url("../../62434fa732124a0fb112aab4/62434fa732124a29b112aac4_ic%20Arrow%20Go.svg");
-  background-position: 50%;
-  background-repeat: no-repeat;
-  background-size: auto;
-  border-top-right-radius: 4px;
-  border-bottom-right-radius: 4px;
-  width: 50px;
-  height: 48px;
-  transition: all .2s;
-}
-
-.footer-form-submit:hover {
-  background-color: #3a4554;
-}
-
 .footer-divider-two {
   background-color: #e4ebf3;
   width: 100%;
@@ -3419,14 +3285,7 @@ textarea.w-input, textarea.w-select {
     font-size: 16px;
   }
 
-  .footer-form {
-    width: 100%;
-    margin-top: 40px;
-  }
-
-  .footer-form-container {
-    max-width: 350px;
-  }
+  
 
   .footer-copyright.text-body {
     font-size: 12px;
